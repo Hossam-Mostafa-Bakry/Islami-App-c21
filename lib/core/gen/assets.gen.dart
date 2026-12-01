@@ -258,6 +258,9 @@ class $AssetsIconsGen {
 class $AssetsImagesGen {
   const $AssetsImagesGen();
 
+  /// File path: assets/images/bearish.png
+  AssetGenImage get bearish => const AssetGenImage('assets/images/bearish.png');
+
   /// File path: assets/images/bottom_decoration_img.png
   AssetGenImage get bottomDecorationImg =>
       const AssetGenImage('assets/images/bottom_decoration_img.png');
@@ -274,6 +277,9 @@ class $AssetsImagesGen {
   AssetGenImage get headerImg =>
       const AssetGenImage('assets/images/header_img.png');
 
+  /// File path: assets/images/kabba.png
+  AssetGenImage get kabba => const AssetGenImage('assets/images/kabba.png');
+
   /// File path: assets/images/left_corner_img.png
   AssetGenImage get leftCornerImg =>
       const AssetGenImage('assets/images/left_corner_img.png');
@@ -286,25 +292,49 @@ class $AssetsImagesGen {
   AssetGenImage get quranBackgroundImg =>
       const AssetGenImage('assets/images/quran_background_img.png');
 
+  /// File path: assets/images/radio.png
+  AssetGenImage get radio => const AssetGenImage('assets/images/radio.png');
+
   /// File path: assets/images/right_corner_img.png
   AssetGenImage get rightCornerImg =>
       const AssetGenImage('assets/images/right_corner_img.png');
+
+  /// File path: assets/images/sebhaHead.png
+  AssetGenImage get sebhaHead =>
+      const AssetGenImage('assets/images/sebhaHead.png');
+
+  /// File path: assets/images/sebha_bg.png
+  AssetGenImage get sebhaBg =>
+      const AssetGenImage('assets/images/sebha_bg.png');
 
   /// File path: assets/images/splash_logo.svg
   SvgGenImage get splashLogo =>
       const SvgGenImage('assets/images/splash_logo.svg');
 
+  /// File path: assets/images/tarhep.png
+  AssetGenImage get tarhep => const AssetGenImage('assets/images/tarhep.png');
+
+  /// File path: assets/images/welcome.png
+  AssetGenImage get welcome => const AssetGenImage('assets/images/welcome.png');
+
   /// List of all assets
   List<dynamic> get values => [
+    bearish,
     bottomDecorationImg,
     hadithCardBackground,
     hadithBackground,
     headerImg,
+    kabba,
     leftCornerImg,
     mostRecentImg,
     quranBackgroundImg,
+    radio,
     rightCornerImg,
+    sebhaHead,
+    sebhaBg,
     splashLogo,
+    tarhep,
+    welcome,
   ];
 }
 

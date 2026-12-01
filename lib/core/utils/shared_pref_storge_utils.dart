@@ -9,7 +9,6 @@ abstract class SharedPrefStorgeUtils {
 
     final recent = prefs.getStringList(_key) ?? [];
 
-    // case there are stored list
     recent.remove(suraNumber);
     recent.insert(0, suraNumber);
 
@@ -17,10 +16,19 @@ abstract class SharedPrefStorgeUtils {
     await prefs.setStringList(_key, trimmed);
   }
 
- static Future<List<String>> getRecentlyList() async {
-
+  static Future<List<String>> getRecentlyList() async {
     final prefs = await SharedPreferences.getInstance();
 
-    return  prefs.getStringList(_key) ?? <String>[];
+    return prefs.getStringList(_key) ?? <String>[];
+  }
+
+  static Future<bool> setbool(String key, bool value) async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.setBool(key, value);
+  }
+
+  static Future<bool?> getbool(String key) async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getBool(key);
   }
 }
