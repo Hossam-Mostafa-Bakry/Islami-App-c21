@@ -1,4 +1,4 @@
-# islami_app_c21
+# islami_app
 
 A new Flutter project.
 

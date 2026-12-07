@@ -17,61 +17,97 @@ import 'package:vector_graphics/vector_graphics.dart' as _vg;
 class $AssetsIconsGen {
   const $AssetsIconsGen();
 
-  /// File path: assets/icons/hadith_icn.svg
-  SvgGenImage get hadithIcn => const SvgGenImage('assets/icons/hadith_icn.svg');
+  /// File path: assets/icons/ic_hadeth.svg
+  SvgGenImage get icHadeth => const SvgGenImage('assets/icons/ic_hadeth.svg');
 
-  /// File path: assets/icons/img_sur_number_frame.png
-  AssetGenImage get imgSurNumberFrame =>
-      const AssetGenImage('assets/icons/img_sur_number_frame.png');
+  /// File path: assets/icons/ic_quran.svg
+  SvgGenImage get icQuran => const SvgGenImage('assets/icons/ic_quran.svg');
 
-  /// File path: assets/icons/quran_icn.svg
-  SvgGenImage get quranIcn => const SvgGenImage('assets/icons/quran_icn.svg');
+  /// File path: assets/icons/ic_radio.svg
+  SvgGenImage get icRadio => const SvgGenImage('assets/icons/ic_radio.svg');
 
-  /// File path: assets/icons/radio_icn.svg
-  SvgGenImage get radioIcn => const SvgGenImage('assets/icons/radio_icn.svg');
+  /// File path: assets/icons/ic_sebha.svg
+  SvgGenImage get icSebha => const SvgGenImage('assets/icons/ic_sebha.svg');
 
-  /// File path: assets/icons/sebha_icn.svg
-  SvgGenImage get sebhaIcn => const SvgGenImage('assets/icons/sebha_icn.svg');
-
-  /// File path: assets/icons/time_icn.svg
-  SvgGenImage get timeIcn => const SvgGenImage('assets/icons/time_icn.svg');
+  /// File path: assets/icons/ic_time.svg
+  SvgGenImage get icTime => const SvgGenImage('assets/icons/ic_time.svg');
 
   /// List of all assets
-  List<dynamic> get values => [
-    hadithIcn,
-    imgSurNumberFrame,
-    quranIcn,
-    radioIcn,
-    sebhaIcn,
-    timeIcn,
-  ];
+  List<SvgGenImage> get values => [icHadeth, icQuran, icRadio, icSebha, icTime];
 }
 
 class $AssetsImagesGen {
   const $AssetsImagesGen();
 
-  /// File path: assets/images/header_img.png
-  AssetGenImage get headerImg =>
-      const AssetGenImage('assets/images/header_img.png');
+  /// File path: assets/images/Glow.png
+  AssetGenImage get glow => const AssetGenImage('assets/images/Glow.png');
 
-  /// File path: assets/images/most_recent_img.png
-  AssetGenImage get mostRecentImg =>
-      const AssetGenImage('assets/images/most_recent_img.png');
+  /// File path: assets/images/Mosque.png
+  AssetGenImage get mosque => const AssetGenImage('assets/images/Mosque.png');
 
-  /// File path: assets/images/quran_background_img.png
-  AssetGenImage get quranBackgroundImg =>
-      const AssetGenImage('assets/images/quran_background_img.png');
+  /// File path: assets/images/SebhaBody.png
+  AssetGenImage get sebhaBody =>
+      const AssetGenImage('assets/images/SebhaBody.png');
+
+  /// File path: assets/images/ShapeLeft.png
+  AssetGenImage get shapeLeft =>
+      const AssetGenImage('assets/images/ShapeLeft.png');
+
+  /// File path: assets/images/ShapeRight.png
+  AssetGenImage get shapeRight =>
+      const AssetGenImage('assets/images/ShapeRight.png');
+
+  /// File path: assets/images/backgroundTasbeeh.png
+  AssetGenImage get backgroundTasbeeh =>
+      const AssetGenImage('assets/images/backgroundTasbeeh.png');
+
+  /// File path: assets/images/background_splash.png
+  AssetGenImage get backgroundSplash =>
+      const AssetGenImage('assets/images/background_splash.png');
+
+  /// File path: assets/images/dua.png
+  AssetGenImage get dua => const AssetGenImage('assets/images/dua.png');
+
+  /// File path: assets/images/headSebha.png
+  AssetGenImage get headSebha =>
+      const AssetGenImage('assets/images/headSebha.png');
+
+  /// File path: assets/images/islami.png
+  AssetGenImage get islami => const AssetGenImage('assets/images/islami.png');
+
+  /// File path: assets/images/kaaba.png
+  AssetGenImage get kaaba => const AssetGenImage('assets/images/kaaba.png');
+
+  /// File path: assets/images/quran.png
+  AssetGenImage get quran => const AssetGenImage('assets/images/quran.png');
+
+  /// File path: assets/images/radio.png
+  AssetGenImage get radio => const AssetGenImage('assets/images/radio.png');
 
   /// File path: assets/images/splash_logo.svg
   SvgGenImage get splashLogo =>
       const SvgGenImage('assets/images/splash_logo.svg');
 
+  /// File path: assets/images/welcome.png
+  AssetGenImage get welcome => const AssetGenImage('assets/images/welcome.png');
+
   /// List of all assets
   List<dynamic> get values => [
-    headerImg,
-    mostRecentImg,
-    quranBackgroundImg,
+    glow,
+    mosque,
+    sebhaBody,
+    shapeLeft,
+    shapeRight,
+    backgroundTasbeeh,
+    backgroundSplash,
+    dua,
+    headSebha,
+    islami,
+    kaaba,
+    quran,
+    radio,
     splashLogo,
+    welcome,
   ];
 }
 
