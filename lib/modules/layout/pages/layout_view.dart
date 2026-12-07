@@ -1,5 +1,9 @@
 
+import 'package:islami_app/modules/hadith/hadith_view.dart';
+import 'package:islami_app/modules/quran/quran_view.dart';
+import 'package:islami_app/modules/radio/radio_view.dart';
 import 'package:islami_app/modules/tasbeeh/pages/tasbeeh_screen.dart';
+import 'package:islami_app/modules/times/times_view.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:islami_app/core/app_colors.dart';
 import 'package:islami_app/modules/layout/widgets/bottom_nav_item.dart';
@@ -18,11 +22,11 @@ class _LayoutViewState extends State<LayoutView> {
   @override
   Widget build(BuildContext context) {
     final List<Widget> pages = [
-      const Center(child: Text('Quran Page')),
-      const Center(child: Text('Hadeth Page')),
+      const QuranView(),
+      const HadithView(),
       const TasbeehScreen(),
-      const Center(child: Text('Radio Page')),
-      const Center(child: Text('Time Page')),
+      const RadioView(),
+      const TimesView() ,
     ];
 
     return Scaffold(

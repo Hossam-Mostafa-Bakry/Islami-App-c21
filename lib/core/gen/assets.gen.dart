@@ -17,6 +17,9 @@ import 'package:vector_graphics/vector_graphics.dart' as _vg;
 class $AssetsIconsGen {
   const $AssetsIconsGen();
 
+  /// File path: assets/icons/hadith_icn.svg
+  SvgGenImage get hadithIcn => const SvgGenImage('assets/icons/hadith_icn.svg');
+
   /// File path: assets/icons/ic_hadeth.svg
   SvgGenImage get icHadeth => const SvgGenImage('assets/icons/ic_hadeth.svg');
 
@@ -32,8 +35,36 @@ class $AssetsIconsGen {
   /// File path: assets/icons/ic_time.svg
   SvgGenImage get icTime => const SvgGenImage('assets/icons/ic_time.svg');
 
+  /// File path: assets/icons/img_sur_number_frame.png
+  AssetGenImage get imgSurNumberFrame =>
+      const AssetGenImage('assets/icons/img_sur_number_frame.png');
+
+  /// File path: assets/icons/quran_icn.svg
+  SvgGenImage get quranIcn => const SvgGenImage('assets/icons/quran_icn.svg');
+
+  /// File path: assets/icons/radio_icn.svg
+  SvgGenImage get radioIcn => const SvgGenImage('assets/icons/radio_icn.svg');
+
+  /// File path: assets/icons/sebha_icn.svg
+  SvgGenImage get sebhaIcn => const SvgGenImage('assets/icons/sebha_icn.svg');
+
+  /// File path: assets/icons/time_icn.svg
+  SvgGenImage get timeIcn => const SvgGenImage('assets/icons/time_icn.svg');
+
   /// List of all assets
-  List<SvgGenImage> get values => [icHadeth, icQuran, icRadio, icSebha, icTime];
+  List<dynamic> get values => [
+    hadithIcn,
+    icHadeth,
+    icQuran,
+    icRadio,
+    icSebha,
+    icTime,
+    imgSurNumberFrame,
+    quranIcn,
+    radioIcn,
+    sebhaIcn,
+    timeIcn,
+  ];
 }
 
 class $AssetsImagesGen {
@@ -72,14 +103,26 @@ class $AssetsImagesGen {
   AssetGenImage get headSebha =>
       const AssetGenImage('assets/images/headSebha.png');
 
+  /// File path: assets/images/header_img.png
+  AssetGenImage get headerImg =>
+      const AssetGenImage('assets/images/header_img.png');
+
   /// File path: assets/images/islami.png
   AssetGenImage get islami => const AssetGenImage('assets/images/islami.png');
 
   /// File path: assets/images/kaaba.png
   AssetGenImage get kaaba => const AssetGenImage('assets/images/kaaba.png');
 
+  /// File path: assets/images/most_recent_img.png
+  AssetGenImage get mostRecentImg =>
+      const AssetGenImage('assets/images/most_recent_img.png');
+
   /// File path: assets/images/quran.png
   AssetGenImage get quran => const AssetGenImage('assets/images/quran.png');
+
+  /// File path: assets/images/quran_background_img.png
+  AssetGenImage get quranBackgroundImg =>
+      const AssetGenImage('assets/images/quran_background_img.png');
 
   /// File path: assets/images/radio.png
   AssetGenImage get radio => const AssetGenImage('assets/images/radio.png');
@@ -102,9 +145,12 @@ class $AssetsImagesGen {
     backgroundSplash,
     dua,
     headSebha,
+    headerImg,
     islami,
     kaaba,
+    mostRecentImg,
     quran,
+    quranBackgroundImg,
     radio,
     splashLogo,
     welcome,
