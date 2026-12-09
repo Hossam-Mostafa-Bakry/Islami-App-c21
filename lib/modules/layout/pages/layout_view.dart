@@ -1,22 +1,14 @@
-import 'package:flutter/material.dart';
-import 'package:islami_app_c21/core/gen/assets.gen.dart';
-import 'package:islami_app_c21/core/theme/app_colors.dart';
-import 'package:islami_app_c21/model/bottom_bar_item_data.dart';
-import 'package:islami_app_c21/modules/hadith/hadith_view.dart';
-import 'package:islami_app_c21/modules/quran/quran_view.dart';
-import 'package:islami_app_c21/modules/radio/radio_view.dart';
-import 'package:islami_app_c21/modules/tasbeh/tasbeh_view.dart';
-import 'package:islami_app_c21/modules/times/times_view.dart';
 
-/// version control system
-/// [Git, Github]
-
-/// versioned [Tracking]
-/// unVersioned
-///
-
+import 'package:islami_app/modules/hadith/hadith_view.dart';
+import 'package:islami_app/modules/quran/quran_view.dart';
+import 'package:islami_app/modules/radio/radio_view.dart';
+import 'package:islami_app/modules/tasbeeh/pages/tasbeeh_screen.dart';
+import 'package:islami_app/modules/times/times_view.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:islami_app/core/app_colors.dart';
+import 'package:islami_app/modules/layout/widgets/bottom_nav_item.dart';
 class LayoutView extends StatefulWidget {
-  static const routeName = '/layout-view';
+  static const String routeName = '/layout_view';
 
   const LayoutView({super.key});
 
@@ -25,52 +17,38 @@ class LayoutView extends StatefulWidget {
 }
 
 class _LayoutViewState extends State<LayoutView> {
-  final List<BottomBarItemData> _bottomBarItems = [
-    BottomBarItemData(Assets.icons.quranIcn, "Quran"),
-    BottomBarItemData(Assets.icons.hadithIcn, "Hadith"),
-    BottomBarItemData(Assets.icons.sebhaIcn, "Tasbeh"),
-    BottomBarItemData(Assets.icons.radioIcn, "Radio"),
-    BottomBarItemData(Assets.icons.timeIcn, "Times"),
-  ];
-
-  final List<Widget> _pages = [
-    QuranView(),
-    HadithView(),
-    TasbehView(),
-    RadioView(),
-    TimesView(),
-  ];
-  int _currentIndex = 0;
+  int selectedIndex = 0;
 
   @override
   Widget build(BuildContext context) {
+    final List<Widget> pages = [
+      const QuranView(),
+      const HadithView(),
+      const TasbeehScreen(),
+      const RadioView(),
+      const TimesView() ,
+    ];
+
     return Scaffold(
-      body: _pages[_currentIndex],
-      bottomNavigationBar: BottomNavigationBar(
-        currentIndex: _currentIndex,
-        onTap: (value) {
-          setState(() {
-            _currentIndex = value;
-          });
-        },
-        items: _bottomBarItems.map((item) {
-          return BottomNavigationBarItem(
-            icon: item.itemIcon.svg(width: 24, height: 24),
-            activeIcon: Container(
-              padding: EdgeInsets.symmetric(horizontal: 20, vertical: 6),
-              decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(66),
-                color: AppColors.darkBlack.withValues(alpha: 0.5),
-              ),
-              child: item.itemIcon.svg(
-                width: 24,
-                height: 24,
-                colorFilter: ColorFilter.mode(AppColors.white, BlendMode.srcIn),
-              ),
-            ),
-            label: item.itemName,
-          );
-        }).toList(),
+      body: pages[selectedIndex],
+
+      bottomNavigationBar: Container(
+        color: AppColors.primary,
+        child: BottomNavigationBar(
+          currentIndex: selectedIndex,
+          onTap: (index) {
+            setState(() {
+              selectedIndex = index;
+            });
+          },
+          type: BottomNavigationBarType.fixed,
+          backgroundColor: AppColors.primary,
+          elevation: 0,
+          showUnselectedLabels: false,
+          selectedItemColor: AppColors.white,
+          unselectedItemColor: AppColors.darkBlack,
+          items: BottomNavItem.items,
+        ),
       ),
     );
   }
